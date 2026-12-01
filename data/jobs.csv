@@ -1,0 +1,4 @@
+job_id,job_title,required_skills
+101,Junior Data Analyst,"python, pandas, numpy, sql, data analysis"
+102,Machine Learning Intern,"python, machine learning, scikit-learn, pandas, statistics"
+103,Frontend Developer Intern,"javascript, react, html, css"
